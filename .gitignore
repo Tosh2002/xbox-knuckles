@@ -1,0 +1,38 @@
+# CMake build folder generated when running cmake -B build
+build/
+
+# Compiled DLL and related linker outputs
+*.dll
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# CMake internals
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Visual Studio
+*.vcxproj.user
+*.suo
+.vs/
+
+# dotnet build output generated in ui/ when running dotnet build or dotnet publish
+ui/bin/
+ui/obj/
+
+# Inno Setup working folders
+# dist/ is where you put pre-built files before compiling the installer
+# installer_out/ is where the compiled .exe lands
+# Both contain binaries, never commit them
+# Upload the final .exe to GitHub Releases instead
+installer/dist/
+installer/installer_out/
+
+# OS clutter
+Thumbs.db
+.DS_Store
+*.swp
+*.orig

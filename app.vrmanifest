@@ -1,0 +1,18 @@
+{
+  "source": "builtin",
+  "applications": [
+    {
+      "app_key":    "valve.xbox_knuckles.ui",
+      "launch_type": "binary",
+      "binary_path_windows": "ui\\XboxKnucklesUI.exe",
+      "auto_launch": true,
+      "is_dashboard_overlay": false,
+      "strings": {
+        "en_us": {
+          "name":        "Xbox \u2192 Knuckles",
+          "description": "Companion UI for the Xbox \u2192 Knuckles SteamVR driver. Maps an Xbox controller to virtual Valve Knuckles controllers. Can be disabled from SteamVR Settings \u2192 Add-ons."
+        }
+      }
+    }
+  ]
+}
